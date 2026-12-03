@@ -1,0 +1,8 @@
+---
+layout: default
+title: Team Ups
+date: 2026-12-03
+permalink: /081/
+---
+
+![Team Ups](/images/team_up_e_korsgaard_color.jpg)
