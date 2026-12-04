@@ -1,0 +1,8 @@
+---
+layout: default
+title: AI Chat
+date: 2026-12-05
+permalink: /084/
+---
+
+![AI Chat](/images/ai_chat_e_korsgaard_colors.jpg)
