@@ -1,0 +1,8 @@
+---
+layout: default
+title: Lip Liner 
+date: 2026-12-13	
+permalink: /0091/
+---
+
+![Lip Liner](/images/lip_liner_e_korsgaard_color.jpg)
