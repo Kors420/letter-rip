@@ -2,7 +2,7 @@
 layout: default
 title: Whiskers		
 date: 2026-12-23	
-permalink: /0100/
+permalink: /0099/
 ---
 
 ![Whiskers](/images/whiskers_e_korsgaard_color.jpg)

@@ -2,7 +2,7 @@
 layout: default
 title: Soylent		
 date: 2026-12-19	
-permalink: /0097/
+permalink: /0096/
 ---
 
 ![Soylent](/images/soylent_e_korsgaard_c.jpg)
