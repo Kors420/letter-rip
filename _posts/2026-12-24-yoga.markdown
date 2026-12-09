@@ -1,0 +1,8 @@
+---
+layout: default
+title: Yoga	
+date: 2026-12-24	
+permalink: /0100/
+---
+
+![Yoga](/images/yoga_teacher_e_korsgaard_c.jpg)
