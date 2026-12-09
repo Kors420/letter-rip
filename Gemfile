@@ -9,3 +9,4 @@ gem 'image_optim'		#Optimizes our images
 gem 'image_optim_pack'		#Tools that image_optim uses
 gem "webrick"
 gem "logger"
+gem "bigdecimal"
