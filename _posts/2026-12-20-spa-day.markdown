@@ -2,7 +2,7 @@
 layout: default
 title: Spa Day		
 date: 2026-12-20	
-permalink: /0097/
+permalink: /0098/
 ---
 
 ![Spa Day](/images/spa_day_e_korsgaard_color.jpg)
